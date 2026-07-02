@@ -1,0 +1,5 @@
+SHG con rebuild
+recall=0.6445
+qps=270.1
+latencia_ms=3.702
+build_s=46.69

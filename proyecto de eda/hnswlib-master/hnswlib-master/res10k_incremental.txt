@@ -1,0 +1,5 @@
+SHG incremental (sin rebuild)
+recall=0.9525
+qps=524.7
+latencia_ms=1.906
+build_s=2.84

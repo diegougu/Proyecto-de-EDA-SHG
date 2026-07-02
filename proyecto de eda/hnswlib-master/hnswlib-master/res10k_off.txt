@@ -1,0 +1,5 @@
+HNSW (sin SHG)
+recall=0.9520
+qps=511.0
+latencia_ms=1.957
+build_s=2.64
