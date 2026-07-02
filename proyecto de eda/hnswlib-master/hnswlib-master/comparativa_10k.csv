@@ -1,0 +1,5 @@
+metrica,HNSW,SHG_sin_rebuild,SHG_con_rebuild
+recall@20,0.9520,0.9525,0.9560
+qps,511.0,524.7,541.2
+latencia_ms,1.957,1.906,1.848
+build_s,2.64,2.84,2.66
